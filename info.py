@@ -11,8 +11,8 @@ id_pattern = re.compile(r'^.\d+$')
 
 # Bot information
 SESSION = environ.get('SESSION', 'TechVJBot')
-API_ID = int(environ.get('API_ID', ''))
-API_HASH = environ.get('API_HASH', '')
+API_ID = int(environ.get('API_ID', '38858502'))
+API_HASH = environ.get('API_HASH', '02812002d3cd5f90c7574dc3577190df')
 BOT_TOKEN = environ.get('BOT_TOKEN', "")
 
 
